@@ -16,6 +16,7 @@ Backend engineer, mostly Go, based in Bengaluru. Over eight years I've worked at
 | **temporal-ai-agents** | A durable execution engine for long-running AI agent workflows. Retries, step leases, a reconciler and a dead-letter queue, so a run picks up where it left off after a crash. | Go, Postgres, Kafka, OpenTelemetry |
 | **robinhood-agentic-bot** | A trading bot where the LLM advises and fixed risk rules decide. Paper trading by default, with position limits and a daily loss kill switch. | Python, Claude API |
 | **emotional-discovery-engine** | Find movies and shows by how you want to feel, not by genre. An LLM-annotated graph of how titles feel to watch, behind a live discovery API. | Python, FastAPI, Postgres, pgvector |
+| [ai-learning-platform](https://github.com/pranshuch/ai-learning-platform) | My own AI engineering curriculum and study site, from model internals to production agent systems. Each lesson maps an AI idea to a familiar distributed-systems pattern and notes where the analogy stops holding. | JavaScript, HTML |
 
 <!-- Link each project name once its repo is public. Add a "Writing" section once the first case study is published. -->
 
