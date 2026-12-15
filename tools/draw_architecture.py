@@ -22,9 +22,9 @@ def box(x, y, w, h, title, sub="", kind="svc"):
     cy = y + h / 2
     t_y, s_y = (cy - 3, cy + 13) if sub else (cy + 5, None)
     out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{{box}}" stroke="{{{stroke}}}" stroke-width="1.5"{dash}/>',
-           f'<text x="{x + w / 2}" y="{t_y}" class="t">{title}</text>']
+           f'<text x="{x + w / 2}" y="{t_y}" class="t" text-anchor="middle">{title}</text>']
     if sub:
-        out.append(f'<text x="{x + w / 2}" y="{s_y}" class="s">{sub}</text>')
+        out.append(f'<text x="{x + w / 2}" y="{s_y}" class="s" text-anchor="middle">{sub}</text>')
     return "\n".join(out)
 
 
@@ -84,7 +84,7 @@ def render(theme):
         f'<marker id="a-{k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
         f'<path d="M0 0 L10 5 L0 10 z" fill="{c[k]}"/></marker>'
         for k in ("arrow", "topic", "db", "bad"))
-    style = (f'text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}}'
+    style = (f'text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}}'
              f'.h{{font-size:17px;font-weight:600;fill:{c["text"]}}}'
              f'.t{{font-size:13px;font-weight:600;fill:{c["text"]}}}'
              f'.s{{font-size:11px;fill:{c["muted"]}}}'
